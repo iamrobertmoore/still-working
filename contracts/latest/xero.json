@@ -1914,13 +1914,13 @@
    ]
   }
  },
- "fetched_at": "2026-12-02T00:22:11+00:00",
+ "fetched_at": "2026-12-03T05:36:11+00:00",
  "name": "Xero Accounting",
- "raw_bytes": 933193,
- "raw_sha256": "fc3273ad7201983caf3a65c8cdc4bcbc5a7cfb8a72e92eeaf31fbf4323797c16",
+ "raw_bytes": 933267,
+ "raw_sha256": "723234a2435bf02aaf33372a357dd7e7a47589dfcf67653145894a751357d541",
  "spec_title": "Xero Accounting API",
  "spec_url": "https://raw.githubusercontent.com/XeroAPI/Xero-OpenAPI/master/xero_accounting.yaml",
- "spec_version": "20.1.0",
+ "spec_version": "21.0.0",
  "vendor": "xero",
  "what_maya_calls_it": "my accounts, where my bookkeeper works"
 }
